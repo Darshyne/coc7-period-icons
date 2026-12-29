@@ -1,4 +1,4 @@
-// Generated from DAS · Cthulhu 0.9.0 by its tools/build-icons-module.mjs: do not edit by hand.
+// Generated from DAS · Cthulhu 0.9.1 by its tools/build-icons-module.mjs: do not edit by hand.
 // Period pictures in place of the stock icons of Call of Cthulhu 7e items. Display only: nothing is written in the world.
 import { MODULE_ID, SYSTEM_ID } from "./constants.mjs";
 import { refreshIcons, registerIcons } from "./data/icons.mjs";

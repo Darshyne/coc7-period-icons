@@ -1,4 +1,4 @@
-// Generated from DAS · Cthulhu 0.9.0 by its tools/build-icons-module.mjs: do not edit by hand.
+// Generated from DAS · Cthulhu 0.9.1 by its tools/build-icons-module.mjs: do not edit by hand.
 // Light sources carried in hand. An object is a light when it carries `flags.das-cthulhu.light`
 // (a partial token light config) or when its name matches one of the presets below.
 import { MODULE_ID, setting, t } from "../constants.mjs";

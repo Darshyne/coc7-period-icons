@@ -1,4 +1,4 @@
-// Generated from DAS · Cthulhu 0.9.0 by its tools/build-icons-module.mjs: do not edit by hand.
+// Generated from DAS · Cthulhu 0.9.1 by its tools/build-icons-module.mjs: do not edit by hand.
 // What kind of ranged weapon is this item? Read from its skill (the official CoC ID, else the skill's own name:
 // a skill translated or made by hand gets an ID built from its name), then from the weapon's name when the skill does not
 // settle it (rifle or shotgun, skill of its own…). No Foundry global here.

@@ -1,4 +1,4 @@
-// Generated from DAS · Cthulhu 0.9.0 by its tools/build-icons-module.mjs: do not edit by hand.
+// Generated from DAS · Cthulhu 0.9.1 by its tools/build-icons-module.mjs: do not edit by hand.
 export const MODULE_ID = "coc7-period-icons";
 export const SYSTEM_ID = "CoC7";
 

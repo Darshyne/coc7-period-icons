@@ -2,7 +2,7 @@
   "id": "coc7-period-icons",
   "title": "CoC7 Period Icons",
   "description": "390 painted pictures of the 1920s to 1940s in place of the stock icons of Call of Cthulhu 7e items: weapons, light sources, clothes, books, gear, vehicles and spells. Display only: nothing is written in the world. The icons of DAS · Cthulhu, on their own.",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "authors": [
     {
       "name": "Darshyne"
@@ -10,7 +10,7 @@
   ],
   "url": "https://github.com/Darshyne/coc7-period-icons",
   "manifest": "https://github.com/Darshyne/coc7-period-icons/releases/latest/download/module.json",
-  "download": "https://github.com/Darshyne/coc7-period-icons/releases/download/v0.9.0/coc7-period-icons-v0.9.0.zip",
+  "download": "https://github.com/Darshyne/coc7-period-icons/releases/download/v0.9.1/coc7-period-icons-v0.9.1.zip",
   "readme": "https://github.com/Darshyne/coc7-period-icons#readme",
   "bugs": "https://github.com/Darshyne/coc7-period-icons/issues",
   "license": "LICENSE",

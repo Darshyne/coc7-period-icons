@@ -1,4 +1,4 @@
-// Generated from DAS · Cthulhu 0.9.0 by its tools/build-icons-module.mjs: do not edit by hand.
+// Generated from DAS · Cthulhu 0.9.1 by its tools/build-icons-module.mjs: do not edit by hand.
 // Period pictures in place of the system's stock icons. The item keeps its own picture in its data: only what is shown
 // changes, and only while the item still wears a stock icon. Handguns, long guns, then melee weapons.
 // The first half has no Foundry global (tools/build-icons.mjs and the node checks read it).

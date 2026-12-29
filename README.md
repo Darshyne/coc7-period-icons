@@ -31,5 +31,5 @@ https://github.com/Darshyne/coc7-period-icons/releases/latest/download/module.js
 
 ## How it is made
 
-Every file here is written by `tools/build-icons-module.mjs` of DAS · Cthulhu (version 0.9.0): do not edit
+Every file here is written by `tools/build-icons-module.mjs` of DAS · Cthulhu (version 0.9.1): do not edit
 them by hand, run the script again.

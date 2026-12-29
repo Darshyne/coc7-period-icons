@@ -1,4 +1,4 @@
-// Generated from DAS · Cthulhu 0.9.0 by its tools/build-icons-module.mjs: do not edit by hand.
+// Generated from DAS · Cthulhu 0.9.1 by its tools/build-icons-module.mjs: do not edit by hand.
 // Bare hands: the unarmed attack of a sheet, and a way to give it one when it has none.
 import { SYSTEM_ID, t } from "../constants.mjs";
 
