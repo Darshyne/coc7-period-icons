@@ -6,6 +6,14 @@
 These are the icons of [DAS · Cthulhu](https://github.com/Darshyne/das-cthulhu), on their own, for a table that wants the pictures without the
 rest of the interface. When DAS · Cthulhu is active, this module does nothing: DAS · Cthulhu already shows them.
 
+## Install
+
+In Foundry, **Add-on Modules → Install Module**, paste this manifest URL:
+
+```
+https://github.com/Darshyne/coc7-period-icons/releases/latest/download/module.json
+```
+
 ## What it does
 
 - A weapon, a light source, a piece of clothing, a book, a piece of gear or a vehicle that still wears a stock icon
