@@ -1,0 +1,42 @@
+{
+  "id": "coc7-period-icons",
+  "title": "CoC7 Period Icons",
+  "description": "309 painted pictures of the 1920s to 1940s in place of the stock icons of Call of Cthulhu 7e items: weapons, light sources, clothes, books, gear and vehicles. Display only: nothing is written in the world. The icons of DAS · Cthulhu, on their own.",
+  "version": "0.9.0",
+  "authors": [
+    {
+      "name": "Darshyne"
+    }
+  ],
+  "license": "LICENSE",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "CoC7",
+        "type": "system",
+        "compatibility": {
+          "minimum": "9.2"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ]
+}
