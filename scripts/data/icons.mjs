@@ -165,6 +165,44 @@ export const OTHER_ICONS = {
 export const GEAR_ICONS = {
   "book": "ordinary book",
   "tome": "occult tome",
+  // The famous books of the Mythos; the others are the tome above.
+  "necronomicon": "Necronomicon",
+  "al-azif": "Al Azif",
+  "king-in-yellow": "The King in Yellow",
+  "rlyeh-text": "R'lyeh Text",
+  "book-of-eibon": "Book of Eibon, Liber Ivonis, Livre d'Ivon",
+  "de-vermiis": "De Vermiis Mysteriis",
+  "nameless-cults": "Unaussprechlichen Kulten, Nameless Cults",
+  "cultes-des-goules": "Cultes des Goules",
+  "pnakotic-manuscripts": "Pnakotic Manuscripts",
+  "stone-tablets": "Eltdown Shards, G'harne Fragments, Zanthu Tablets",
+  "sea-tome": "Cthaat Aquadingen, Ponape Scripture, Book of Dagon",
+  "revelations-of-glaaki": "Revelations of Gla'aki",
+  "azathoth-poems": "Azathoth and Others",
+  "people-of-the-monolith": "People of the Monolith",
+  "book-of-dzyan": "Book of Dzyan",
+  "celaeno-fragments": "Celaeno Fragments",
+  "cthulhu-notes": "Cthulhu in the Necronomicon",
+  "clithanus": "Confessions of the Mad Monk Clithanus",
+  "opera-score": "Massa di Requiem per Shuggay",
+  "monstres-kynde": "Monstres and their Kynde",
+  "books-of-hsan": "Seven Cryptical Books of Hsan",
+  "sussex-manuscript": "Sussex Manuscript",
+  "thaumaturgical-prodigies": "Thaumaturgical Prodigies in the New-England Canaan",
+  "true-magick": "True Magick",
+  // Occult books and papers of our own world.
+  "key-of-solomon": "Key of Solomon",
+  "witch-hammer": "Malleus Maleficarum",
+  "theosophy": "Isis Unveiled, The Secret Doctrine",
+  "alchemy-book": "books of alchemy, Edward Kelly",
+  "ceremonial-magic": "The Magus, Abra-Melin, History of Magic",
+  "black-book": "Schwarzes Buch von Costernulus",
+  "folklore-study": "The Golden Bough, The Witch-Cult in Western Europe",
+  "forest-tales": "Tales of the Old Forest",
+  "cipher-diary": "diary of Wilbur Whateley",
+  "sermons": "sermon",
+  "research-papers": "geological report, papers of a scholar",
+  "dream-book": "Catechisms of Sorrow",
   "journal": "notebook, diary",
   "letter": "letter, telegram, documents",
   "newspaper": "newspaper, clipping",
@@ -317,7 +355,46 @@ export const GEAR_ICONS = {
   "steamer-trunk": "steamer trunk",
   "travel-bag": "travelling bag",
   "patent-leather-case": "patent leather case",
-  "suitcase": "suitcase"
+  "suitcase": "suitcase",
+  // Communications, games, music, outings.
+  "telephone": "candlestick telephone",
+  "radio": "radio set with its horn",
+  "telegraph": "telegraph key and sounder",
+  "phonograph": "horn gramophone",
+  "record": "shellac record in its sleeve",
+  "talking-board": "spirit board and planchette",
+  "playing-cards": "deck of playing cards",
+  "chess-set": "chess set",
+  "violin": "violin and bow",
+  "camera-film": "roll of camera film",
+  "postcard": "picture postcards",
+  "ticket": "tickets: train, ship, tram, show",
+  "guitar": "parlour guitar",
+  "saxophone": "saxophone",
+  "boxing-gloves": "boxing gloves",
+  "bicycle": "bicycle",
+  "spare-wheel": "spare wheel of a car",
+  "artillery-shells": "field gun shell and mortar bomb",
+  // Eating and drinking.
+  "beer": "mug of beer",
+  "cocktail": "cocktail and shaker",
+  "gin": "bootleg gin",
+  "wine": "bottle and glass of wine",
+  "meal": "hot meal on a plate",
+  "groceries": "basket of groceries",
+  // The house, the car, sports.
+  "desk": "oak desk",
+  "rocking-chair": "rocking chair",
+  "persian-rug": "Persian rug",
+  "sofa": "parlour sofa",
+  "refrigerator": "refrigerator",
+  "vacuum-cleaner": "vacuum cleaner",
+  "electric-fan": "electric fan",
+  "golf-bag": "golf bag and clubs",
+  "baseball-glove": "baseball glove and ball",
+  "tennis-racket": "tennis racket and ball",
+  "car-tools": "car jack, tyre pump and patches",
+  "banjo": "banjo"
 };
 
 /** Clothes, after the fashion pages of the 1920s equipment list. */
@@ -602,8 +679,50 @@ const MAGAZINES = [
   ["pocket-magazine", both(MAG, "\\.(?:22|25|32)\\b|6[.,]35|7[.,]65|de poche|pocket")]
 ];
 
+// The books of the Mythos and of the occult, by their English, French or original title. "Cthulhu in the Necronomicon"
+// is not the Necronomicon.
+const MYTHOS_BOOKS = [
+  ["necronomicon", /^(the |le )?necronomicon\b/],
+  ["al-azif", /^(the |l.)?(kitab )?al[- ]azif\b/],
+  ["king-in-yellow", /^(the king in yellow|le roi en jaune)\b/],
+  ["rlyeh-text", /^(the |le )?(r.?lyeh text|textes? de r.?lyeh)\b/],
+  ["book-of-eibon", /(book|livre) (of|d.) ?eibon|^liber ivonis|^(le )?livre d.ivon\b/],
+  ["de-vermiis", /de vermii?s mysteriis|(mysteries of the worm|mysteres du ver)/],
+  ["nameless-cults", /unaussprechlichen kulten|nameless cults|cultes innom?mables/],
+  ["cultes-des-goules", /cultes? des goules/],
+  ["pnakotic-manuscripts", /pnakoti(c|ques?)/],
+  ["stone-tablets", /eltdown|g.?harne fragments|fragments de g.?harne|zanthu/],
+  ["sea-tome", /cthaat aquadingen|ponape|(book|livre) (of|de) dagon|savoir de l.abysse|secretum maris/],
+  ["revelations-of-glaaki", /revelations (of|de) gla.?aki/],
+  ["azathoth-poems", /azathoth (and others|et autres)/],
+  ["people-of-the-monolith", /(people of the|peuple du) monolithe?\b/],
+  ["book-of-dzyan", /(book|livre|stanzas|stances) (of|de) dzyan/],
+  ["celaeno-fragments", /celaeno fragments|fragments de celaeno/],
+  ["cthulhu-notes", /cthulhu (in the|dans le) necronomicon/],
+  ["clithanus", /clithanus/],
+  ["opera-score", /requiem per shuggay/],
+  ["monstres-kynde", /monstres and their kynde|monstres et leurs semblables/],
+  ["books-of-hsan", /(books|livres) (cryptiques )?(of|de) hsan/],
+  ["sussex-manuscript", /sussex manuscript|manuscrit du sussex|cultus maleficarum/],
+  ["thaumaturgical-prodigies", /thaumaturgical prodigies|prodiges thaumaturgiques/],
+  ["true-magick", /^true magick|^(la )?magie veritable/],
+  ["key-of-solomon", /clavicula salomonis|clavicules? de salomon|keys? of solomon/],
+  ["witch-hammer", /malleus maleficarum|marteau des sorcieres|hammer of (the )?witches/],
+  ["theosophy", /isis (devoilee|unveiled)|(doctrine secrete|secret doctrine)/],
+  ["alchemy-book", /alchimistes a travers|ecrits alchimiques|alchemical writings|alchemists through/],
+  ["ceremonial-magic", /abra-?melin|^(le |the )?magus\b|histoire de la magie|history of magic|thaumaturgie veritable/],
+  ["black-book", /costernulus/],
+  ["folklore-study", /rameau d.or\b|golden bough|culte des sorcieres|witch-cult|monographie eli davenport|davenport monograph/],
+  ["forest-tales", /contes de la vieille foret|tales of the old forest/],
+  ["cipher-diary", /wilbur whateley/],
+  ["sermons", /^(les? |the )?sermons?\b/],
+  ["research-papers", /articles de renforth|renforth papers|(rapport|etude) geologique|geological (report|survey)|societe americaine de psychologie/],
+  ["dream-book", /catechismes du chagrin|catechisms of sorrow/]
+];
+
 // By name, the first that matches: a newspaper before a diary ("journal").
 const GEAR = [
+  ...MYTHOS_BOOKS,
   ...EXPLOSIVES,
   RITUAL_DAGGER,
   ["watchmaker-loupe", /(lorgnon|loupe) d.horloger|loupe de (joaillier|bijoutier)|(watchmaker|jewell?er).{0,3} (loupe|glass)/],
@@ -745,9 +864,47 @@ const GEAR = [
   ["steamer-trunk", /\bmalle\b|(steamer|travel) trunk|^trunk$/],
   ["travel-bag", /sac de voyage|travel(l?ing)? bag/],
   ["patent-leather-case", /cuir verni|patent leather/],
-  ["suitcase", /\bvalises?\b|suit ?case/]
+  ["suitcase", /\bvalises?\b|suit ?case/],
+  // A ticket first: "ticket for a radio show". The equipment list names some by their distance or their class alone.
+  ["ticket", /^(billets?|tickets?)\b|\btickets?$|^places? (de|dans un) (cinema|theatre)|^concert, |^\d[\d\s]* km$|^(entrepont|premiere classe|deuxieme classe), aller/],
+  ["postcard", /cartes? postales?|post ?cards?/],
+  ["telephone", /^telephone\b|^((candlestick|desk|wall) )?(tele)?phone$/],
+  ["telegraph", /telegraph(e|ie|y)?\b/],
+  ["radio", /^radio( set| receiver)?$|poste de (radio|t\.?s\.?f)|(recepteur|poste) radio|(portable|table) radio|radio (set|receiver)\b/],
+  ["record", /disques? (pour|de) (phonographe|gramophone)|^disques?$|(phonograph|gramophone|shellac) records?/],
+  ["phonograph", /phonograph|gramophone|victrola/],
+  ["talking-board", /\bouija\b|(spirit|talking) board|planchette/],
+  ["playing-cards", /(jeu|paquet) de cartes|cartes a jouer|playing cards|deck of cards/],
+  ["chess-set", /\bechecs\b|echiquier|\bchess/],
+  ["violin", /\bviolon\b|\bviolin\b|\bfiddle\b/],
+  ["camera-film", /\bpellicules?\b|(camera|photographic) film|film roll|roll of film/],
+  ["guitar", /\bguitare?\b/],
+  ["saxophone", /\bsaxo(phone)?\b/],
+  ["boxing-gloves", /gants?\b.*\bboxe\b|boxing gloves?/],
+  ["bicycle", /^(velo|bicyclette|bicycle|bike)\b/],
+  ["spare-wheel", /roue de secours|spare (wheel|tire|tyre)/],
+  ["artillery-shells", /^projectiles?\b.*\d mm|\bobus\b|(artillery|mortar|howitzer) (shells?|rounds?|bombs?)/],
+  ["beer", /^bieres?\b|\bbeer$|^beer\b/],
+  ["cocktail", /^cocktails?\b|cocktail shaker/],
+  ["gin", /^gin\b|\bgin$/],
+  ["wine", /^vin\b|bouteille de vin|\bwine$|^wine\b/],
+  ["meal", /^(repas|(petit[- ])?dejeuner|diner|souper|breakfast|lunch|dinner|supper|meal)\b|^poulet roti|^pot[- ]au[- ]feu/],
+  // The groceries of the equipment list, by their whole name.
+  ["groceries", /^(bacon|beurre|biscuits? aux figues|carottes?|gigot d.agneau|huile d.olive.*|jambon( fume)?|laitue|lard|mais|oranges?|petits pois|pommes? de terre|prunes?|peches?|riz|saucisses?( fumees?)?|tomates?|(œ|oe)ufs?|butter|carrots?|lettuce|ham|potato(es)?|tomato(es)?|eggs?|rice|sausages?|groceries)$/],
+  ["desk", /^bureau( (en|de) \w+)?$|^(oak |writing )?desk$/],
+  ["rocking-chair", /rocking[- ]chair|fauteuil a bascule/],
+  ["persian-rug", /^tapis (persan|d.orient)|(persian|oriental) (rug|carpet)/],
+  ["sofa", /^salon\b|^canape\b|^(sofa|couch|settee)\b/],
+  ["refrigerator", /frigidaire|refrigerat(eur|or)|^glaciere\b|ice ?box/],
+  ["vacuum-cleaner", /aspirateur|vacuum cleaner/],
+  ["electric-fan", /ventilateur|(electric|table) fan\b/],
+  ["golf-bag", /\bclubs?\b.*\bgolf\b|\bgolf (clubs?|bag)\b|sac de golf/],
+  ["baseball-glove", /^(balle|gant).*\bbase-?ball\b|base-?ball (glove|mitt)|^base-?ball$/],
+  ["tennis-racket", /raquette\b.*\btennis\b|tennis rac(k|qu)et/],
+  ["car-tools", /^cric\b|(car|screw) jack\b|pompe a (air|velo|pneus?)|(tyre|tire|bicycle|air) pump|reparation de pneus?|(tyre|tire) (repair|patch)/],
+  ["banjo", /\bbanjo\b/]
 ];
-const DOCUMENTS = ["book", "tome", "bible", "encyclopedia", "journal", "letter", "newspaper", "map"];
+const DOCUMENTS = [...MYTHOS_BOOKS.map(([key]) => key), "book", "tome", "bible", "encyclopedia", "journal", "letter", "newspaper", "map"];
 
 const CLOTHES = [
   ["dog-fur-coat", /fourrure de chien|dog fur/],
@@ -865,6 +1022,27 @@ const VEHICLES = [
 // What belongs to a vehicle, or a ride in one.
 const NOT_VEHICLE = /^(cles?|clefs?|keys?|carte|photo\w*|plan|billet|ticket|roue|pneu|pieces?|permis|manuel|facture)\b|\b(keys?|tickets?|parts?|manual|photo(graph)?|tires?|tyres?)$/;
 
+/** A pentagram for the spells: one colour and one sign for each type the system knows. */
+export const SPELL_ICONS = {
+  "spell": "spell without a type (green, flame)",
+  "spell-combat": "combat (red, lightning)",
+  "spell-summon": "summon (orange, claw marks)",
+  "spell-call": "call a deity (violet, open eye)",
+  "spell-dismiss": "dismiss (white, closed eye)",
+  "spell-gate": "gate (turquoise, arch)",
+  "spell-bind": "bind (gold, padlock)",
+  "spell-contact": "contact (blue, spiral)",
+  "spell-enchantment": "enchantment (pink, moon and star)"
+};
+
+// A spell may have several types: the first of these wins, enchantment says the least.
+const SPELL_TYPES = ["combat", "summon", "call", "dismiss", "gate", "bind", "contact", "enchantment"];
+
+export function spellKeys(system = {}) {
+  const type = SPELL_TYPES.find(t => system?.type?.[t]);
+  return type ? [`spell-${type}`, "spell"] : ["spell"];
+}
+
 export function vehicleKeys(name) {
   const text = plain(name).trim().replace(/\s*\(.*\)$/, "");
   const key = NOT_VEHICLE.test(text) ? null : named(VEHICLES, text);
@@ -925,15 +1103,15 @@ function pictureKeys(item) {
  * @returns {string|null}
  */
 export function iconFor(item, files = ICON_FILES) {
-  let family = { weapon: "weapons", item: "lights", book: "gear" }[item?.type];
+  let family = { weapon: "weapons", item: "lights", book: "gear", spell: "spells" }[item?.type];
   if ( !family ) return null;
   const own = item.flags?.[MODULE_ID]?.icon ?? item.flags?.["das-cthulhu"]?.icon;
   if ( own === "none" ) return null;
   if ( own && /[/.]/.test(own) ) return own;
   if ( !own && !isStock(item._source?.img) ) return null;
-  let keys = own ? [own] : (family === "weapons" ? pictureKeys(item) : (family === "lights" ? lightKeys(item) : []));
+  let keys = own ? [own] : ({ weapons: () => pictureKeys(item), lights: () => lightKeys(item), spells: () => spellKeys(item._source?.system ?? item.system) }[family]?.() ?? []);
   // An object that is no light, or a book: clothes, else gear, else a vehicle.
-  if ( (family !== "weapons") && !keys.some(k => files.lights?.includes(k)) ) {
+  if ( ["lights", "gear"].includes(family) && !keys.some(k => files.lights?.includes(k)) ) {
     const name = item._source?.name ?? item.name;
     if ( !own ) keys = (item.type === "item") ? clothesKeys(name) : [];
     family = keys.some(k => files.clothes?.includes(k)) ? "clothes" : "gear";
@@ -955,7 +1133,7 @@ export function indexItem(entry) {
 }
 
 /** Beyond name, type and picture: what the choice of a picture looks at. */
-const INDEX_FIELDS = ["system.properties", "system.skill", "system.gains", "system.mythosRating", "system.range.normal.damage",
+const INDEX_FIELDS = ["system.properties", "system.skill", "system.gains", "system.mythosRating", "system.type", "system.range.normal.damage",
   `flags.${MODULE_ID}`, "flags.das-cthulhu", "flags.CoC7.cocidFlag"];
 
 /**

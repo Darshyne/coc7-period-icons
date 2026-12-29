@@ -1,7 +1,7 @@
 # CoC7 Period Icons
 
-309 painted pictures of the 1920s to 1940s for the items of **Call of Cthulhu 7e** on Foundry VTT (V14, CoC7 9.2 or later):
-75 weapons, 8 lights, 62 clothes, 150 gear, 14 vehicles.
+390 painted pictures of the 1920s to 1940s for the items of **Call of Cthulhu 7e** on Foundry VTT (V14, CoC7 9.2 or later):
+75 weapons, 8 lights, 62 clothes, 222 gear, 14 vehicles, 9 spells.
 
 These are the icons of [DAS · Cthulhu](https://github.com/Darshyne/das-cthulhu), on their own, for a table that wants the pictures without the
 rest of the interface. When DAS · Cthulhu is active, this module does nothing: DAS · Cthulhu already shows them.
@@ -16,10 +16,11 @@ https://github.com/Darshyne/coc7-period-icons/releases/latest/download/module.js
 
 ## What it does
 
-- A weapon, a light source, a piece of clothing, a book, a piece of gear or a vehicle that still wears a stock icon
+- A weapon, a light source, a piece of clothing, a book, a piece of gear, a vehicle or a spell that still wears a stock icon
   (empty, `icons/…`, `systems/…` or an `.svg`) shows a picture of its own: on sheets, in chat cards and in
   compendium lists.
-- An item is recognised by its CoC ID, then by its name in English or French; a weapon by its skill too.
+- An item is recognised by its CoC ID, then by its name in English or French; a weapon by its skill too. A spell shows
+  the pentagram of its type: one colour and one sign for each.
 - Nothing is written in the world: the item keeps its own picture in its data, and a picture you chose is never replaced.
 - One world setting, **Period icons**, turns it all off.
 
